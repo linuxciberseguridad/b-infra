@@ -1,0 +1,6 @@
+{
+  "name": "BWP InfraDesign Studio — Infrastructure Design & Engineering Software",
+  "description": "Plataforma profesional de diseño 2D/3D, planificación de redes, Wi-Fi, videovigilancia, control de acceso y documentación de infraestructura tecnológica sobre planos arquitectónicos. Created by Bryan Carcamo — BWP Software.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
